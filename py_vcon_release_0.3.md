@@ -41,3 +41,21 @@ These will cause some incompatibilities, but we think they are a necessary chang
 
  8) jq is now a Vcon method  
  The [jq method](../blob/main/vcon/README.md#jq) provides the JSON query capabilities of the [jq](https://jqlang.github.io/jq/manual/) command line interface
+
+ 9) Created Accessor Abstraction for Getting the Transcribe Analysis Object for a Given Dialog  
+ This is provided through the **Vcon** method: [find_transcript_for_dialog](../blob/main/vcon/README.md#find_transcript_for_dialog)
+
+ 9) Don't Transcribe Dialogs that already have a Transcribe Analysis Object
+
+ 9) Transcribe FilterPlugins support input_dialogs Option  
+ This allows specifying a subset of the dialogs to be transcribed.
+
+ 9) vcon CLI supports HTTP get and post  
+ These provide an additional means of [input and output](../blob/main/vcon/bin/README.md#command-operation) of a vCon to the CLI
+
+
+## Bug Fixes
+
+ 1) Fixed handling of email Multipart Bodies in Dialog Objects
+
+ 2) Corrected product, vendor schema labeling of Whisper Transcribe Objects
