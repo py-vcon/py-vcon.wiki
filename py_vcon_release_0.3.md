@@ -51,7 +51,7 @@ These will cause some incompatibilities, but we think they are a necessary chang
  This allows specifying a subset of the dialogs to be transcribed.
 
  9) vcon CLI supports HTTP get and post  
- These provide an additional means of [input and output](../blob/main/vcon/bin/README.md#command-operation) of a vCon to the CLI
+ These provide an additional means of [input and output](../blob/main/vcon/bin/README.md#io-options) of a vCon to the CLI
 
 
 ## Bug Fixes
