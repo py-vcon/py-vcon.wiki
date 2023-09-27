@@ -17,7 +17,7 @@ These will cause some incompatibilities, but we think they are a necessary chang
  1) More documentation  
  Our main [README](../blob/main/README.md) is better organized and has more detail  
  The **FilterPlugin**s now generate their own [documentation](../blob/main/vcon/filter_plugins/README.md)  
- The **Vcon** class methods documentation is available in a [README](../blob/main/vcon/README.md)
+ The **Vcon** class methods documentation is available in a [README](../../blob/main/vcon/README.md)
  The documentation in the code is better structured and more consistent
 
  2) [Deepgram](../blob/main/vcon/filter_plugins/README.md#vconfilter_pluginsimpldeepgramdeepgram) has been added as another transcription **FilterPlugin**    
@@ -39,3 +39,5 @@ These will cause some incompatibilities, but we think they are a necessary chang
  7) Support for ingesting **Zoom** Recordings
  There is a new vcon CLI **add** option: [in-zoom](../blob/main/vcon/bin/README.md#command-operation) for reading in Google Meet audio/video recordings and chat exchanges and converting them into a vCon.
 
+ 8) jq is now a Vcon method  
+ The [jq method](../blob/main/vcon/README.md#jq) provides the JSON query capabilities of the [jq](https://jqlang.github.io/jq/manual/) command line interface
