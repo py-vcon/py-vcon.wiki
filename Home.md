@@ -10,4 +10,4 @@
 
 ## Announcements
 
- * [2023 Sept. 27](vcon_release_0.2)
+ * [2023 Sept. 27 py-vcon Version 0.3 Released.](vcon_release_0.3)
