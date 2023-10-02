@@ -2,6 +2,10 @@
 
 We are please to announce the release of py-vcon Version 0.3
 
+[py-vcon documentation](../blob/main/README.md)
+
+# Release Notes
+
 ## API Changes
 
 We have had to make a few changes to the API from Version 0.2.
