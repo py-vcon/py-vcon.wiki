@@ -2,6 +2,10 @@
 
 We are please to announce the release of py-vcon Version 0.3
 
+You can get the latest from pypi using:
+
+    pip3 install python-vcon
+
 [py-vcon documentation](../blob/main/README.md)
 
 # Release Notes
