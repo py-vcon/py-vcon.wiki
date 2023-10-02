@@ -21,7 +21,7 @@ These will cause some incompatibilities, but we think they are a necessary chang
  1) More documentation  
  Our main [README](../blob/main/README.md) is better organized and has more detail  
  The **FilterPlugin**s now generate their own [documentation](../blob/main/vcon/filter_plugins/README.md)  
- The **Vcon** class methods documentation is available in a [README](../blob/main/vcon/README.md)
+ The **Vcon** class methods documentation is available in a [README](../blob/main/vcon/README.md)  
  The documentation in the code is better structured and more consistent
 
  2) [Deepgram](../blob/main/vcon/filter_plugins/README.md#vconfilter_pluginsimpldeepgramdeepgram) has been added as another transcription **FilterPlugin**    
