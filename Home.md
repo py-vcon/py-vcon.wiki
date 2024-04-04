@@ -9,5 +9,5 @@
  * [Overview](../blob/main/py_vcon_server/README.md)
 
 ## Announcements
- * [2024 Apr. 4 py-vcon CLI and Library Version 0.3.1 Release.](py_vcon_reoelase_0.3.1)
+ * [2024 Apr. 4 py-vcon CLI and Library Version 0.3.1 Released.](py_vcon_release_0.3.1)
  * [2023 Oct. 2 py-vcon CLI and Library Version 0.3 Released.](py_vcon_release_0.3)
