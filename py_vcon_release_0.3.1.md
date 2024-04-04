@@ -1,4 +1,4 @@
-# Python Package python-vcon (vcon CLI and library) Version 0.3 Released!
+# Python Package python-vcon (vcon CLI and library) Version 0.3.1 Released!
 
 We are please to announce the release of py-vcon Version 0.3.1
 
