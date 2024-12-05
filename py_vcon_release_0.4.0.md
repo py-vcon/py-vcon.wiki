@@ -29,5 +29,5 @@ This release has an exciting new set of features and enhancements.
   * Improved error/exception handling
   * Documentation improvements and edits
   * Experimental vCon conversions to/from CBOR format
-  * Python 3.11 added to automated Unit testing workflows (testing Python 3.8-3.11)
+  * Python 3.11 added to automated Unit testing workflows (now testing Python 3.8-3.11)
 
