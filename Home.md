@@ -9,6 +9,7 @@
  * [Overview](../blob/main/py_vcon_server/README.md)
 
 ## Announcements
- * [2024 Dec. 4 python-vcon CLI and Library Version 0.4.0 Released](py_vcon_release_0.4.0)
- * [2024 Apr. 4 python-vcon CLI and Library Version 0.3.1 Released](py_vcon_release_0.3.1)
- * [2023 Oct. 2 python-vcon CLI and Library Version 0.3 Released](py_vcon_release_0.3)
+ * 2024 Dec. 5 [py-vcon-server Version 0.3.0 Released](py_vcon_server_release_0.3.0)
+ * 2024 Dec. 4 [python-vcon CLI and Library Version 0.4.0 Released](py_vcon_release_0.4.0)
+ * 2024 Apr. 4 [python-vcon CLI and Library Version 0.3.1 Released](py_vcon_release_0.3.1)
+ * 2023 Oct. 2 [python-vcon CLI and Library Version 0.3 Released](py_vcon_release_0.3)
