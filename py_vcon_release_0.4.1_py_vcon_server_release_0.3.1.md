@@ -2,15 +2,15 @@
 
 We are please to announce the new release of the python-vcon and py-vcon-server packages.
 
+[python-vcon documentation](../blob/main/README.md)  
 You can get the vcon version 0.4.1 package from pypi using:
 
     pip3 install python-vcon
 
+[py-vcon-server documentation](../blob/main/py_vcon_server/README.md)  
 You can get the server version 0.3.1 from pypi using:
 
     pip3 install py-vcon-server
-
-[py-vcon documentation](../blob/main/py_vcon_server/README.md)
 
 # Release Notes
 
