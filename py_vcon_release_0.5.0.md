@@ -37,4 +37,4 @@ You can get version 0.5.0 from pypi using:
   Resolved issues related to supporting the latest JOSE JWE (JSON Web Encryption) specifications.
 
 - **Improved default options for `input_dialogs`**:  
-  Made more sensible default selections for the `input_dialogs` options for transcribers.
+  Made more sensible default value for the `input_dialogs` options for transcriber filter_plugins
