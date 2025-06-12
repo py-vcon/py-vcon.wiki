@@ -3,6 +3,7 @@
 We are please to announce the release of py-vcon-server Version 0.4.0.
 This release adds significant improvements to the usability and configurability of **py_vcon_server**.
 The Visual Pipeline Editor, in particular, provides an intuitive way to build and manage VconPipelines (AI workflows) without the need for coding.
+The Visual Pipeline Editor also demonstrates the power of the **Admin RESTful APIs** in **py_vcon_server**.
 
 You can get the server version 0.4.0 from pypi using:
 
@@ -15,6 +16,7 @@ You can get the server version 0.4.0 from pypi using:
 ### Visual Pipeline Editor
 The **Visual Pipeline Editor** is a new addition to **py_vcon_server**, offering a **true no-code graphical interface** for creating, configuring, deploying, and monitoring VconPipelines.
 This feature helps you get up and running quickly with just a few clicks.
+The Visual Pipeline Editor also demonstrates the power of the **Admin RESTful APIs** in **py_vcon_server**.
 
 **Key Features:**
 - Construct VconPipeline definitions (workflows) with a graphical layout.
