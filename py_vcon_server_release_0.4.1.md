@@ -1,4 +1,13 @@
+# Python Package py-vcon-server Version 0.4.1 Released!
 
+We are please to announce the release of py-vcon-server Version 0.4.1.
+This release adds a number of improvements to the reliability and test coverage of **py_vcon_server**.
+
+You can get the server version 0.4.1 from pypi using:
+
+    pip3 install py-vcon-server
+
+[py-vcon documentation](../blob/main/py_vcon_server/README.md)
 
 ## py_vcon_server Release Notes
 
